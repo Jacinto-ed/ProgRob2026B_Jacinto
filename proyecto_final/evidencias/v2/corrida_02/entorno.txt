@@ -1,0 +1,4 @@
+ROS_DOMAIN_ID=91
+GZ_PARTITION=forkbot_consolidado_v2_11831
+GZ_IP=127.0.0.1
+Paquete=/home/jacinto/Descargas/ForkBot_Consolidado_R5/workspace/install/forkbot_final

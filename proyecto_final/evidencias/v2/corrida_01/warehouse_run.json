@@ -1,0 +1,522 @@
+{
+  "mode": "autonomous_astar_physical",
+  "expected_objects": 3,
+  "detected_objects": 3,
+  "arrivals": 3,
+  "arrival_rate": 1.0,
+  "successes": 3,
+  "delivery_rate": 1.0,
+  "total_path_m": 51.09936659417625,
+  "collision_episodes": 0,
+  "replans": 1,
+  "recovery_attempts": 1,
+  "contact_log": [],
+  "plans": [
+    {
+      "class": "red",
+      "loaded": false,
+      "path": [
+        [
+          -3.4496070714846687,
+          -0.85
+        ],
+        [
+          1.0315258674552403,
+          -1.984762962432935
+        ]
+      ],
+      "length_m": 4.6225793013599885,
+      "radius_m": 0.99,
+      "attempt": 1
+    },
+    {
+      "class": "red",
+      "loaded": true,
+      "path": [
+        [
+          2.288658593350593,
+          -2.048510071321426
+        ],
+        [
+          -0.75,
+          -1.65
+        ],
+        [
+          -1.3499999999999999,
+          -0.8999999999999999
+        ],
+        [
+          -2.1,
+          1.05
+        ],
+        [
+          -1.9613438125484297,
+          2.15
+        ]
+      ],
+      "length_m": 7.223110147396318,
+      "radius_m": 1.12,
+      "attempt": 1
+    },
+    {
+      "class": "green",
+      "loaded": false,
+      "path": [
+        [
+          -3.7533324561303147,
+          2.1487741605837725
+        ],
+        [
+          -3.4499999999999997,
+          1.2
+        ],
+        [
+          -0.75,
+          -1.5
+        ],
+        [
+          0.15,
+          -1.65
+        ],
+        [
+          1.05,
+          -1.5
+        ],
+        [
+          1.5,
+          -0.75
+        ],
+        [
+          1.6365983625809077,
+          0.10813327378033265
+        ]
+      ],
+      "length_m": 8.382869170009284,
+      "radius_m": 0.99,
+      "attempt": 1
+    },
+    {
+      "class": "green",
+      "loaded": true,
+      "path": [
+        [
+          2.6584450442333436,
+          0.09496135529147272
+        ],
+        [
+          1.05,
+          -1.65
+        ],
+        [
+          0.0,
+          -1.7999999999999998
+        ],
+        [
+          -0.75,
+          -1.65
+        ],
+        [
+          -1.96158245756664,
+          0.0
+        ]
+      ],
+      "length_m": 6.245748060862353,
+      "radius_m": 1.12,
+      "attempt": 1
+    },
+    {
+      "class": "blue",
+      "loaded": false,
+      "path": [
+        [
+          -3.7540827234270893,
+          -0.0008253605823889211
+        ],
+        [
+          -3.4499999999999997,
+          -0.8999999999999999
+        ],
+        [
+          -2.85,
+          -1.3499999999999999
+        ],
+        [
+          0.44999999999999996,
+          -1.65
+        ],
+        [
+          1.05,
+          -1.5
+        ],
+        [
+          1.5,
+          -0.75
+        ],
+        [
+          1.5,
+          0.8999999999999999
+        ],
+        [
+          0.9307435394112624,
+          1.9052615808792899
+        ]
+      ],
+      "length_m": 9.311167819228798,
+      "radius_m": 0.99,
+      "attempt": 1
+    },
+    {
+      "class": "blue",
+      "loaded": true,
+      "path": [
+        [
+          2.188455245339837,
+          1.9452193271611515
+        ],
+        [
+          1.5,
+          -1.2
+        ],
+        [
+          0.75,
+          -1.7999999999999998
+        ],
+        [
+          -1.9615695130607111,
+          -2.15
+        ]
+      ],
+      "length_m": 6.914218814315947,
+      "radius_m": 1.12,
+      "attempt": 1
+    },
+    {
+      "class": "blue",
+      "loaded": true,
+      "path": [
+        [
+          1.5160400867097943,
+          -1.126279025766662
+        ],
+        [
+          1.05,
+          -1.65
+        ],
+        [
+          -1.9615695130607111,
+          -2.15
+        ]
+      ],
+      "length_m": 3.7538481764009415,
+      "radius_m": 1.12,
+      "attempt": 2
+    }
+  ],
+  "state_history": [
+    "INICIO",
+    "DETECTAR",
+    "PLANIFICAR",
+    "NAVEGAR",
+    "ALINEAR",
+    "ALINEAR",
+    "LLEGADA",
+    "INSERTAR",
+    "ELEVAR",
+    "PLANIFICAR",
+    "TRANSPORTAR",
+    "TRANSPORTAR",
+    "DEPOSITAR",
+    "RETIRAR",
+    "VERIFICAR",
+    "ENTREGADO",
+    "DETECTAR",
+    "PLANIFICAR",
+    "NAVEGAR",
+    "ALINEAR",
+    "ALINEAR",
+    "LLEGADA",
+    "INSERTAR",
+    "ELEVAR",
+    "PLANIFICAR",
+    "TRANSPORTAR",
+    "TRANSPORTAR",
+    "DEPOSITAR",
+    "RETIRAR",
+    "VERIFICAR",
+    "ENTREGADO",
+    "DETECTAR",
+    "PLANIFICAR",
+    "NAVEGAR",
+    "ALINEAR",
+    "ALINEAR",
+    "LLEGADA",
+    "INSERTAR",
+    "ELEVAR",
+    "PLANIFICAR",
+    "TRANSPORTAR",
+    "RECUPERACION",
+    "PLANIFICAR",
+    "TRANSPORTAR",
+    "TRANSPORTAR",
+    "DEPOSITAR",
+    "RETIRAR",
+    "VERIFICAR",
+    "ENTREGADO",
+    "FIN"
+  ],
+  "objects": [
+    {
+      "class": "red",
+      "detected_position_m": [
+        2.6815258674552402,
+        -1.984762962432935
+      ],
+      "zone_m": [
+        -2.35,
+        2.15
+      ],
+      "success": true,
+      "arrival_success": true,
+      "initial_pose": [
+        2.75,
+        -2.05,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "stage_offset_m": 1.65,
+      "dock_entry": {
+        "attempt": 1,
+        "distance": 1.1275437116635791,
+        "cross": -0.00738760784425363,
+        "yaw": -0.024213518578825644,
+        "fork_envelope": 0.005841180611738772
+      },
+      "distance_final_m": 1.1275679130153273,
+      "dock_final": {
+        "attempt": 1,
+        "distance": 0.46134140664940704,
+        "cross": -0.001489928678573893,
+        "yaw": -0.003229859410608102,
+        "fork_envelope": 0.000893005565512829
+      },
+      "inserted_pose": [
+        2.75,
+        -2.05,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "raised_pose": [
+        2.75,
+        -2.05,
+        0.159825,
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "lift_height_m": 0.18195760202936492,
+      "carried_pose": [
+        -2.34236,
+        2.12643,
+        0.1785,
+        0.0,
+        0.0,
+        -0.022522
+      ],
+      "placed_pose": [
+        -2.34237,
+        2.12643,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.022522
+      ],
+      "final_pose": [
+        -2.34237,
+        2.12643,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.022522
+      ],
+      "transport_distance_m": 6.585954734265944,
+      "destination_error_m": 0.02477421643564126,
+      "path_length_m": 14.78458505096602,
+      "time_sim_s": 216.106,
+      "replans": 0
+    },
+    {
+      "class": "green",
+      "detected_position_m": [
+        3.0365983625809077,
+        0.10813327378033265
+      ],
+      "zone_m": [
+        -2.35,
+        0.0
+      ],
+      "success": true,
+      "arrival_success": true,
+      "initial_pose": [
+        3.12,
+        0.1,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "stage_offset_m": 1.4,
+      "dock_entry": {
+        "attempt": 1,
+        "distance": 1.1275988498414995,
+        "cross": 0.02222926228371229,
+        "yaw": 0.023923884651331127,
+        "fork_envelope": 0.017836674493664533
+      },
+      "distance_final_m": 1.1278179402126705,
+      "dock_final": {
+        "attempt": 1,
+        "distance": 0.4615549557666565,
+        "cross": 0.005038644708527287,
+        "yaw": 0.010923070263537542,
+        "fork_envelope": 0.003024777349637929
+      },
+      "inserted_pose": [
+        3.12,
+        0.1,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "raised_pose": [
+        3.12,
+        0.1,
+        0.170514,
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lift_height_m": 0.19201327803087137,
+      "carried_pose": [
+        -2.34246,
+        -0.015892,
+        0.1785,
+        -0.0,
+        0.0,
+        -0.028279
+      ],
+      "placed_pose": [
+        -2.34247,
+        -0.015892,
+        -0.0,
+        0.0,
+        -0.0,
+        -0.028279
+      ],
+      "final_pose": [
+        -2.34247,
+        -0.015892,
+        -0.0,
+        0.0,
+        -0.0,
+        -0.028279
+      ],
+      "transport_distance_m": 5.463699246532883,
+      "destination_error_m": 0.017585692025052654,
+      "path_length_m": 17.253214578750026,
+      "time_sim_s": 268.286,
+      "replans": 0
+    },
+    {
+      "class": "blue",
+      "detected_position_m": [
+        2.5807435394112623,
+        1.9052615808792899
+      ],
+      "zone_m": [
+        -2.35,
+        -2.15
+      ],
+      "success": true,
+      "arrival_success": true,
+      "initial_pose": [
+        2.65,
+        1.95,
+        -0.0,
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "stage_offset_m": 1.65,
+      "dock_entry": {
+        "attempt": 1,
+        "distance": 1.1275758561577318,
+        "cross": 0.02115181161768631,
+        "yaw": 0.023880256529535005,
+        "fork_envelope": 0.01676717281384179
+      },
+      "distance_final_m": 1.127774228524731,
+      "dock_final": {
+        "attempt": 1,
+        "distance": 0.46154475466016276,
+        "cross": 0.004780672838848421,
+        "yaw": 0.010364372706406916,
+        "fork_envelope": 0.0028694748235116667
+      },
+      "inserted_pose": [
+        2.65,
+        1.95,
+        -0.0,
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "raised_pose": [
+        2.65,
+        1.95,
+        0.170514,
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lift_height_m": 0.1920132805924424,
+      "carried_pose": [
+        -2.34206,
+        -2.14732,
+        0.1785,
+        -0.0,
+        0.0,
+        -0.007428
+      ],
+      "placed_pose": [
+        -2.34207,
+        -2.14732,
+        -0.0,
+        0.0,
+        -0.0,
+        -0.007428
+      ],
+      "final_pose": [
+        -2.34207,
+        -2.14732,
+        -0.0,
+        0.0,
+        -0.0,
+        -0.007428
+      ],
+      "transport_distance_m": 6.458234593702834,
+      "destination_error_m": 0.008370621243372489,
+      "path_length_m": 19.061174034599496,
+      "time_sim_s": 286.654,
+      "replans": 1
+    }
+  ],
+  "termination_reason": "Tres dep\u00f3sitos f\u00edsicos verificados",
+  "ground_truth_used_for_docking_and_verification": true,
+  "contact_coverage": "obstacle and cargo including deck and runners; intended active support excluded; runner contact during insertion is unexpected",
+  "time_sim_s": 779.282
+}

@@ -1,0 +1,68 @@
+{
+  "expected_objects": 3,
+  "detected_objects": 3,
+  "successes": 3,
+  "arrival_rate": 1.0,
+  "total_path_m": 9.974807929096615,
+  "collision_episodes": 0,
+  "replans": 0,
+  "state_history": [
+    "INICIO",
+    "DETECTAR",
+    "PLANIFICAR",
+    "NAVEGAR",
+    "LLEGADA",
+    "DETECTAR",
+    "PLANIFICAR",
+    "NAVEGAR",
+    "LLEGADA",
+    "DETECTAR",
+    "PLANIFICAR",
+    "NAVEGAR",
+    "LLEGADA",
+    "DETECTAR",
+    "FIN"
+  ],
+  "objects": [
+    {
+      "class": "blue",
+      "detected_position_m": [
+        -0.2921733281044782,
+        -2.5772097567068593
+      ],
+      "success": true,
+      "distance_final_m": 1.328906114643178,
+      "time_sim_s": 8.802,
+      "path_length_m": 1.5332154454989484,
+      "replans": 0,
+      "reason": "Radio de llegada satisfecho"
+    },
+    {
+      "class": "red",
+      "detected_position_m": [
+        2.8236951282269893,
+        0.15184441681089222
+      ],
+      "success": true,
+      "distance_final_m": 1.2275449934590854,
+      "time_sim_s": 15.202,
+      "path_length_m": 2.988826722664253,
+      "replans": 0,
+      "reason": "Radio de llegada satisfecho"
+    },
+    {
+      "class": "green",
+      "detected_position_m": [
+        -2.6244617912563006,
+        1.5245640142978154
+      ],
+      "success": true,
+      "distance_final_m": 1.3388597303920133,
+      "time_sim_s": 26.598,
+      "path_length_m": 5.452765760933406,
+      "replans": 0,
+      "reason": "Radio de llegada satisfecho"
+    }
+  ],
+  "termination_reason": "Objetos procesados"
+}

@@ -1,0 +1,4 @@
+Modelo mecánico: José Jacinto Sánchez, actividad 4, ProgRob2026B_Jacinto.
+Se reutilizan ai_classifier.py, detector_core.py y mlp_color_shape.npz del material docente del Dr. Ángel Ignacio Paredes López, repositorio https://github.com/angelparedes-lab/ProgRob2026B (ZIP facilitado por el estudiante). El paquete original no declara una licencia concreta; conservar atribución y confirmar autorización docente antes de republicar estos archivos públicamente. El modelo original fue entrenado con recortes sintéticos dibujados, no se afirma que se haya entrenado en Gazebo. La validación con Gazebo es parte de la entrega. La navegación, el escenario y la integración son adaptaciones para ForkBot.
+
+Referencias de diseño: principios de rueda esférica, eje motriz y apoyos libres inspirados por documentación de https://github.com/keshavwxyz/ros2-gazebo-multi-forklift/blob/main/docs/robot_model.md (Apache-2.0); implementación propia.

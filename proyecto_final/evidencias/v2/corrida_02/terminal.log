@@ -1,0 +1,246 @@
+[INFO] [launch]: All log files can be found below /home/jacinto/.ros/log/2026-11-30-00-15-17-578922-jacinto-CREM-WXX9-11890
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [11906]
+[INFO] [robot_state_publisher-2]: process started with pid [11908]
+[INFO] [static_transform_publisher-3]: process started with pid [11909]
+[INFO] [parameter_bridge-4]: process started with pid [11910]
+[INFO] [parameter_bridge-5]: process started with pid [11911]
+[INFO] [vision-6]: process started with pid [11912]
+[INFO] [warehouse-7]: process started with pid [11913]
+[static_transform_publisher-3] [INFO] [1796019318.593039556] [static_transform_publisher_LGQjWk70GgMk57qq]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.000000', '0.000000', '7.500000')
+[static_transform_publisher-3] rotation: ('0.707107', '-0.707107', '0.000000', '0.000000')
+[static_transform_publisher-3] from 'world' to 'camera_optical_link'
+[robot_state_publisher-2] [WARN] [1796019318.607597083] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1796019318.608887564] [robot_state_publisher]: Robot initialized
+[parameter_bridge-4] [INFO] [1796019318.639731631] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/forkbot/lift_cmd (std_msgs/msg/Float64) -> /forkbot/lift_cmd (gz.msgs.Double)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796019318.643881668] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796019318.646586128] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796019318.656066771] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796019318.658835570] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796019318.661983391] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796019318.665986927] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/wheel_odom (gz.msgs.Odometry) -> /wheel_odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796019318.669970417] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796019318.671553579] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/forkbot_tf (gz.msgs.Pose_V) -> /forkbot_tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="forkbot_cell"]/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:/home/jacinto/Descargas/ForkBot_Consolidado_R5/workspace/install/forkbot_final/share/forkbot_final/worlds/warehouse.sdf:L687]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[parameter_bridge-5] [INFO] [1796019319.641079799] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/obstacle/link/body/sensor/contact/contact (gz.msgs.Contacts) -> /contacts/obstacle (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.653243712] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/red/link/body/sensor/contact/contact (gz.msgs.Contacts) -> /contacts/red (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.654293757] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/green/link/body/sensor/contact/contact (gz.msgs.Contacts) -> /contacts/green (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.654833397] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/blue/link/body/sensor/contact/contact (gz.msgs.Contacts) -> /contacts/blue (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.655369390] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/blue/link/body/sensor/contact_deck/contact (gz.msgs.Contacts) -> /contacts/blue/deck (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.655973008] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/blue/link/body/sensor/contact_runner_0/contact (gz.msgs.Contacts) -> /contacts/blue/runner_0 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.656569964] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/blue/link/body/sensor/contact_runner_1/contact (gz.msgs.Contacts) -> /contacts/blue/runner_1 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.657099695] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/blue/link/body/sensor/contact_runner_2/contact (gz.msgs.Contacts) -> /contacts/blue/runner_2 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.657877967] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/red/link/body/sensor/contact_deck/contact (gz.msgs.Contacts) -> /contacts/red/deck (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.658684451] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/red/link/body/sensor/contact_runner_0/contact (gz.msgs.Contacts) -> /contacts/red/runner_0 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.659557819] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/red/link/body/sensor/contact_runner_1/contact (gz.msgs.Contacts) -> /contacts/red/runner_1 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.660325300] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/red/link/body/sensor/contact_runner_2/contact (gz.msgs.Contacts) -> /contacts/red/runner_2 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.660802524] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/green/link/body/sensor/contact_deck/contact (gz.msgs.Contacts) -> /contacts/green/deck (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.661620650] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/green/link/body/sensor/contact_runner_0/contact (gz.msgs.Contacts) -> /contacts/green/runner_0 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.662267398] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/green/link/body/sensor/contact_runner_1/contact (gz.msgs.Contacts) -> /contacts/green/runner_1 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.662664904] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/green/link/body/sensor/contact_runner_2/contact (gz.msgs.Contacts) -> /contacts/green/runner_2 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796019319.663076898] [forkbot_contact_bridge]: Creating GZ->ROS Bridge: [/world/forkbot_cell/model/obstacle_2/link/body/sensor/contact/contact (gz.msgs.Contacts) -> /contacts/obstacle_2 (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[vision-6] [INFO] [1796019320.169621577] [forkbot_vision]: Esperando imagen, camera_info y TF world -> camera_optical_link
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="forkbot_cell"]/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:/home/jacinto/Descargas/ForkBot_Consolidado_R5/workspace/install/forkbot_final/share/forkbot_final/worlds/warehouse.sdf:L687]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] libEGL warning: Not allowed to force software rendering when API explicitly selects a hardware device.
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] libEGL warning: Not allowed to force software rendering when API explicitly selects a hardware device.
+[vision-6] [INFO] [1796019323.064897774] [forkbot_vision]: Imagen 1: IA=3, HSV=3; IA 5.8 ms
+[INFO] [create-8]: process started with pid [12255]
+[create-8] [INFO] [1796019323.618703191] [ros_gz_sim]: Waiting messages on topic [/robot_description].
+[create-8] [INFO] [1796019324.619616114] [ros_gz_sim]: Waiting messages on topic [/robot_description].
+[create-8] [INFO] [1796019325.554754682] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-8]: process has finished cleanly [pid 12255]
+[parameter_bridge-4] [INFO] [1796019325.848081946] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[parameter_bridge-4] [INFO] [1796019326.515948016] [ros_gz_bridge]: Passing message from ROS std_msgs/msg/Float64 to Gazebo gz.msgs.Double (showing msg only once per type)
+[warehouse-7] [INFO] [1796019329.273677685] [forkbot_warehouse]: DETECTAR : 
+[warehouse-7] [INFO] [1796019332.942454644] [forkbot_warehouse]: PLANIFICAR red: A* sin carga
+[warehouse-7] [INFO] [1796019332.946670394] [forkbot_warehouse]: NAVEGAR red: A*: 2 puntos, 4.62 m
+[vision-6] [INFO] [1796019340.440990054] [forkbot_vision]: Imagen 16: IA=3, HSV=3; IA 3.2 ms
+[vision-6] [INFO] [1796019357.322312136] [forkbot_vision]: Imagen 31: IA=3, HSV=3; IA 4.1 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796019372.969221479] [forkbot_warehouse]: ALINEAR red: eje de tarima 0.000 rad
+[vision-6] [INFO] [1796019378.424772761] [forkbot_vision]: Imagen 46: IA=3, HSV=3; IA 3.6 ms
+[warehouse-7] [INFO] [1796019381.063768070] [forkbot_warehouse]: ALINEAR red: intento 1/3, sin giro de retorno
+[vision-6] [INFO] [1796019398.797483479] [forkbot_vision]: Imagen 61: IA=3, HSV=3; IA 3.4 ms
+[warehouse-7] [INFO] [1796019405.751840485] [forkbot_warehouse]: Acople: distancia=1.1276, lateral=-0.0074, yaw=-0.0243, envolvente=0.0058
+[warehouse-7] [INFO] [1796019407.338199597] [forkbot_warehouse]: LLEGADA red: 1.128 m
+[warehouse-7] [INFO] [1796019407.341479844] [forkbot_warehouse]: INSERTAR red: 
+[vision-6] [INFO] [1796019410.934393300] [forkbot_vision]: Imagen 76: IA=3, HSV=3; IA 2.6 ms
+[vision-6] [INFO] [1796019423.024463983] [forkbot_vision]: Imagen 91: IA=3, HSV=3; IA 4.2 ms
+[vision-6] [INFO] [1796019433.917283207] [forkbot_vision]: Imagen 106: IA=3, HSV=3; IA 2.8 ms
+[warehouse-7] [INFO] [1796019437.964539522] [forkbot_warehouse]: Acople: distancia=0.4616, lateral=-0.0015, yaw=-0.0032, envolvente=0.0009
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796019439.390952582] [forkbot_warehouse]: ELEVAR red: 
+[vision-6] [INFO] [1796019445.889922074] [forkbot_vision]: Imagen 121: IA=3, HSV=3; IA 2.6 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796019450.998875631] [forkbot_warehouse]: PLANIFICAR red: A* con carga
+[warehouse-7] [INFO] [1796019451.055324449] [forkbot_warehouse]: TRANSPORTAR red: A*: 5 puntos, 7.22 m
+[vision-6] [INFO] [1796019460.201737421] [forkbot_vision]: Imagen 136: IA=3, HSV=3; IA 11.3 ms
+[vision-6] [INFO] [1796019474.022928392] [forkbot_vision]: Imagen 151: IA=3, HSV=3; IA 2.7 ms
+[vision-6] [INFO] [1796019484.459855798] [forkbot_vision]: Imagen 166: IA=3, HSV=3; IA 3.8 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019501.689757136] [forkbot_vision]: Imagen 181: IA=3, HSV=3; IA 3.5 ms
+[vision-6] [INFO] [1796019517.563002075] [forkbot_vision]: Imagen 196: IA=3, HSV=3; IA 2.8 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019531.924973584] [forkbot_vision]: Imagen 211: IA=3, HSV=3; IA 2.8 ms
+[vision-6] [INFO] [1796019543.314187775] [forkbot_vision]: Imagen 226: IA=3, HSV=3; IA 3.0 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019556.544252242] [forkbot_vision]: Imagen 241: IA=3, HSV=3; IA 3.3 ms
+[vision-6] [INFO] [1796019566.716392423] [forkbot_vision]: Imagen 256: IA=3, HSV=3; IA 2.7 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019578.350091731] [forkbot_vision]: Imagen 271: IA=3, HSV=3; IA 3.1 ms
+[vision-6] [INFO] [1796019589.557762181] [forkbot_vision]: Imagen 286: IA=3, HSV=3; IA 2.7 ms
+[warehouse-7] [INFO] [1796019599.074820115] [forkbot_warehouse]: TRANSPORTAR red: Aproximación final al depósito en reversa
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019604.440180131] [forkbot_vision]: Imagen 301: IA=3, HSV=3; IA 3.8 ms
+[vision-6] [INFO] [1796019616.415960398] [forkbot_vision]: Imagen 316: IA=3, HSV=3; IA 3.5 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796019621.312824879] [forkbot_warehouse]: DEPOSITAR red: 
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796019627.591094376] [forkbot_warehouse]: RETIRAR red: 
+[vision-6] [INFO] [1796019628.889433946] [forkbot_vision]: Imagen 331: IA=3, HSV=3; IA 8.5 ms
+[vision-6] [INFO] [1796019646.644857328] [forkbot_vision]: Imagen 346: IA=3, HSV=3; IA 2.9 ms
+[warehouse-7] [INFO] [1796019655.658154209] [forkbot_warehouse]: VERIFICAR red: 
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796019657.092573150] [forkbot_warehouse]: ENTREGADO red: 
+[warehouse-7] [INFO] [1796019657.104645163] [forkbot_warehouse]: DETECTAR : 
+[warehouse-7] [INFO] [1796019659.005056341] [forkbot_warehouse]: PLANIFICAR green: A* sin carga
+[warehouse-7] [INFO] [1796019659.085288347] [forkbot_warehouse]: NAVEGAR green: A*: 7 puntos, 8.38 m
+[vision-6] [INFO] [1796019661.354324455] [forkbot_vision]: Imagen 361: IA=3, HSV=3; IA 3.5 ms
+[vision-6] [INFO] [1796019671.122411351] [forkbot_vision]: Imagen 376: IA=3, HSV=3; IA 4.2 ms
+[vision-6] [INFO] [1796019685.043215628] [forkbot_vision]: Imagen 391: IA=3, HSV=3; IA 2.5 ms
+[vision-6] [INFO] [1796019699.648796540] [forkbot_vision]: Imagen 406: IA=3, HSV=3; IA 3.5 ms
+[vision-6] [INFO] [1796019712.382029605] [forkbot_vision]: Imagen 421: IA=3, HSV=3; IA 3.6 ms
+[vision-6] [INFO] [1796019725.605141994] [forkbot_vision]: Imagen 436: IA=3, HSV=3; IA 3.8 ms
+[vision-6] [INFO] [1796019738.703454838] [forkbot_vision]: Imagen 451: IA=3, HSV=3; IA 7.1 ms
+[vision-6] [INFO] [1796019748.660537873] [forkbot_vision]: Imagen 466: IA=3, HSV=3; IA 4.3 ms
+[vision-6] [INFO] [1796019761.541254663] [forkbot_vision]: Imagen 481: IA=3, HSV=3; IA 2.6 ms
+[vision-6] [INFO] [1796019773.680644263] [forkbot_vision]: Imagen 496: IA=3, HSV=3; IA 3.1 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796019778.130878013] [forkbot_warehouse]: ALINEAR green: eje de tarima 0.000 rad
+[vision-6] [INFO] [1796019785.509346290] [forkbot_vision]: Imagen 511: IA=3, HSV=3; IA 2.4 ms
+[warehouse-7] [INFO] [1796019791.139231600] [forkbot_warehouse]: ALINEAR green: intento 1/3, sin giro de retorno
+[vision-6] [INFO] [1796019800.628948514] [forkbot_vision]: Imagen 526: IA=3, HSV=3; IA 6.4 ms
+[warehouse-7] [INFO] [1796019805.873129896] [forkbot_warehouse]: Acople: distancia=1.1276, lateral=0.0225, yaw=0.0725, envolvente=0.0173
+[warehouse-7] [INFO] [1796019809.693189581] [forkbot_warehouse]: LLEGADA green: 1.128 m
+[warehouse-7] [INFO] [1796019809.696309281] [forkbot_warehouse]: INSERTAR green: 
+[vision-6] [INFO] [1796019814.035485613] [forkbot_vision]: Imagen 541: IA=3, HSV=3; IA 3.0 ms
+[vision-6] [INFO] [1796019828.713960816] [forkbot_vision]: Imagen 556: IA=3, HSV=3; IA 3.3 ms
+[vision-6] [INFO] [1796019840.081001887] [forkbot_vision]: Imagen 571: IA=3, HSV=3; IA 9.8 ms
+[warehouse-7] [INFO] [1796019840.753741561] [forkbot_warehouse]: Acople: distancia=0.4616, lateral=0.0051, yaw=0.0111, envolvente=0.0031
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796019842.207288740] [forkbot_warehouse]: ELEVAR green: 
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796019848.585945090] [forkbot_warehouse]: PLANIFICAR green: A* con carga
+[warehouse-7] [INFO] [1796019848.630827998] [forkbot_warehouse]: TRANSPORTAR green: A*: 5 puntos, 6.25 m
+[vision-6] [INFO] [1796019851.887766400] [forkbot_vision]: Imagen 586: IA=3, HSV=3; IA 2.4 ms
+[vision-6] [INFO] [1796019864.953156220] [forkbot_vision]: Imagen 601: IA=3, HSV=3; IA 3.7 ms
+[vision-6] [INFO] [1796019877.319349682] [forkbot_vision]: Imagen 616: IA=3, HSV=3; IA 10.0 ms
+[vision-6] [INFO] [1796019888.992242016] [forkbot_vision]: Imagen 631: IA=3, HSV=3; IA 2.5 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019900.622050266] [forkbot_vision]: Imagen 646: IA=3, HSV=3; IA 2.4 ms
+[vision-6] [INFO] [1796019913.052747813] [forkbot_vision]: Imagen 661: IA=3, HSV=3; IA 3.2 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019929.703532202] [forkbot_vision]: Imagen 676: IA=3, HSV=3; IA 2.7 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019943.445860382] [forkbot_vision]: Imagen 691: IA=3, HSV=3; IA 4.2 ms
+[vision-6] [INFO] [1796019955.676024503] [forkbot_vision]: Imagen 706: IA=3, HSV=3; IA 3.7 ms
+[vision-6] [INFO] [1796019968.263073458] [forkbot_vision]: Imagen 721: IA=3, HSV=3; IA 2.9 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019983.885674747] [forkbot_vision]: Imagen 736: IA=3, HSV=3; IA 3.5 ms
+[warehouse-7] [INFO] [1796019988.629230087] [forkbot_warehouse]: TRANSPORTAR green: Aproximación final al depósito en reversa
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796019997.092632194] [forkbot_vision]: Imagen 751: IA=3, HSV=3; IA 3.5 ms
+[vision-6] [INFO] [1796020008.081634425] [forkbot_vision]: Imagen 766: IA=3, HSV=3; IA 3.0 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020012.776346564] [forkbot_warehouse]: DEPOSITAR green: 
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020019.320620179] [forkbot_warehouse]: RETIRAR green: 
+[vision-6] [INFO] [1796020023.538843287] [forkbot_vision]: Imagen 781: IA=3, HSV=3; IA 4.9 ms
+[vision-6] [INFO] [1796020035.106807687] [forkbot_vision]: Imagen 796: IA=3, HSV=3; IA 3.7 ms
+[warehouse-7] [INFO] [1796020046.477945625] [forkbot_warehouse]: VERIFICAR green: 
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020047.914647718] [forkbot_warehouse]: ENTREGADO green: 
+[warehouse-7] [INFO] [1796020047.921671396] [forkbot_warehouse]: DETECTAR : 
+[warehouse-7] [INFO] [1796020049.366803901] [forkbot_warehouse]: PLANIFICAR blue: A* sin carga
+[warehouse-7] [INFO] [1796020049.457552965] [forkbot_warehouse]: NAVEGAR blue: A*: 8 puntos, 9.31 m
+[vision-6] [INFO] [1796020050.312698666] [forkbot_vision]: Imagen 811: IA=3, HSV=3; IA 2.7 ms
+[vision-6] [INFO] [1796020062.042263875] [forkbot_vision]: Imagen 826: IA=3, HSV=3; IA 3.4 ms
+[vision-6] [INFO] [1796020076.238261955] [forkbot_vision]: Imagen 841: IA=3, HSV=3; IA 4.8 ms
+[vision-6] [INFO] [1796020089.489118929] [forkbot_vision]: Imagen 856: IA=3, HSV=3; IA 3.6 ms
+[vision-6] [INFO] [1796020101.259018902] [forkbot_vision]: Imagen 871: IA=3, HSV=3; IA 6.6 ms
+[vision-6] [INFO] [1796020112.842470884] [forkbot_vision]: Imagen 886: IA=3, HSV=3; IA 6.4 ms
+[vision-6] [INFO] [1796020123.627888768] [forkbot_vision]: Imagen 901: IA=3, HSV=3; IA 3.5 ms
+[vision-6] [INFO] [1796020134.591201291] [forkbot_vision]: Imagen 916: IA=3, HSV=3; IA 3.9 ms
+[vision-6] [INFO] [1796020145.411288925] [forkbot_vision]: Imagen 931: IA=3, HSV=3; IA 2.6 ms
+[vision-6] [INFO] [1796020158.671163906] [forkbot_vision]: Imagen 946: IA=3, HSV=3; IA 3.4 ms
+[vision-6] [INFO] [1796020171.741204533] [forkbot_vision]: Imagen 961: IA=3, HSV=3; IA 2.5 ms
+[vision-6] [INFO] [1796020182.493128110] [forkbot_vision]: Imagen 976: IA=3, HSV=3; IA 3.9 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020186.316166430] [forkbot_warehouse]: ALINEAR blue: eje de tarima 0.000 rad
+[vision-6] [INFO] [1796020196.482325760] [forkbot_vision]: Imagen 991: IA=3, HSV=3; IA 2.5 ms
+[warehouse-7] [INFO] [1796020202.953205179] [forkbot_warehouse]: ALINEAR blue: intento 1/3, sin giro de retorno
+[vision-6] [INFO] [1796020210.087158893] [forkbot_vision]: Imagen 1006: IA=3, HSV=3; IA 2.6 ms
+[warehouse-7] [INFO] [1796020222.708391697] [forkbot_warehouse]: Acople: distancia=1.1276, lateral=0.0213, yaw=0.0689, envolvente=0.0165
+[vision-6] [INFO] [1796020225.274699944] [forkbot_vision]: Imagen 1021: IA=3, HSV=3; IA 3.8 ms
+[warehouse-7] [INFO] [1796020226.431046818] [forkbot_warehouse]: LLEGADA blue: 1.128 m
+[warehouse-7] [INFO] [1796020226.435874096] [forkbot_warehouse]: INSERTAR blue: 
+[vision-6] [INFO] [1796020236.164333494] [forkbot_vision]: Imagen 1036: IA=3, HSV=3; IA 9.2 ms
+[vision-6] [INFO] [1796020250.227551148] [forkbot_vision]: Imagen 1051: IA=3, HSV=3; IA 2.7 ms
+[warehouse-7] [INFO] [1796020257.279585243] [forkbot_warehouse]: Acople: distancia=0.4616, lateral=0.0048, yaw=0.0104, envolvente=0.0029
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020258.818162502] [forkbot_warehouse]: ELEVAR blue: 
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020265.113480356] [forkbot_warehouse]: PLANIFICAR blue: A* con carga
+[vision-6] [INFO] [1796020265.123323483] [forkbot_vision]: Imagen 1066: IA=3, HSV=3; IA 3.9 ms
+[warehouse-7] [INFO] [1796020265.175016253] [forkbot_warehouse]: TRANSPORTAR blue: A*: 4 puntos, 6.91 m
+[vision-6] [INFO] [1796020277.193003038] [forkbot_vision]: Imagen 1081: IA=3, HSV=3; IA 4.3 ms
+[vision-6] [INFO] [1796020291.138475594] [forkbot_vision]: Imagen 1096: IA=3, HSV=3; IA 3.8 ms
+[vision-6] [INFO] [1796020300.045393091] [forkbot_vision]: Imagen 1111: IA=3, HSV=3; IA 3.4 ms
+[vision-6] [INFO] [1796020310.872322995] [forkbot_vision]: Imagen 1126: IA=3, HSV=3; IA 2.8 ms
+[vision-6] [INFO] [1796020321.416874418] [forkbot_vision]: Imagen 1141: IA=3, HSV=3; IA 2.8 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796020332.762709084] [forkbot_vision]: Imagen 1156: IA=3, HSV=3; IA 4.1 ms
+[vision-6] [INFO] [1796020343.361398650] [forkbot_vision]: Imagen 1171: IA=3, HSV=3; IA 3.7 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796020354.674745937] [forkbot_vision]: Imagen 1186: IA=3, HSV=3; IA 4.9 ms
+[vision-6] [INFO] [1796020366.173991645] [forkbot_vision]: Imagen 1201: IA=3, HSV=3; IA 4.1 ms
+[vision-6] [INFO] [1796020376.767402464] [forkbot_vision]: Imagen 1216: IA=3, HSV=3; IA 4.5 ms
+[vision-6] [INFO] [1796020388.807607448] [forkbot_vision]: Imagen 1231: IA=3, HSV=3; IA 2.9 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020399.086073011] [forkbot_warehouse]: TRANSPORTAR blue: Aproximación final al depósito en reversa
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[vision-6] [INFO] [1796020400.150930116] [forkbot_vision]: Imagen 1246: IA=3, HSV=3; IA 2.5 ms
+[vision-6] [INFO] [1796020410.852005084] [forkbot_vision]: Imagen 1261: IA=3, HSV=3; IA 2.8 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020423.344047356] [forkbot_warehouse]: DEPOSITAR blue: 
+[vision-6] [INFO] [1796020423.965920422] [forkbot_vision]: Imagen 1276: IA=3, HSV=3; IA 2.6 ms
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020429.650241887] [forkbot_warehouse]: RETIRAR blue: 
+[vision-6] [INFO] [1796020436.199436028] [forkbot_vision]: Imagen 1291: IA=3, HSV=3; IA 3.9 ms
+[vision-6] [INFO] [1796020448.155160135] [forkbot_vision]: Imagen 1306: IA=3, HSV=3; IA 2.7 ms
+[warehouse-7] [INFO] [1796020457.662193857] [forkbot_warehouse]: VERIFICAR blue: 
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead_camera"]/link[@name="camera_link"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L22]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[warehouse-7] [INFO] [1796020459.103938160] [forkbot_warehouse]: ENTREGADO blue: 
+[warehouse-7] [INFO] [1796020459.111283977] [forkbot_warehouse]: FIN : Tres depósitos físicos verificados
+[warehouse-7] [INFO] [1796020459.119126187] [forkbot_warehouse]: RESULTADOS: {"mode": "autonomous_astar_physical", "expected_objects": 3, "detected_objects": 3, "arrivals": 3, "arrival_rate": 1.0, "successes": 3, "delivery_rate": 1.0, "total_path_m": 51.10272363294145, "collision_episodes": 0, "replans": 0, "recovery_attempts": 0, "contact_log": [], "plans": [{"class": "red", "loaded": false, "path": [[-3.4496070714846687, -0.85], [1.0315258674552403, -1.984762962432935]], "length_m": 4.6225793013599885, "radius_m": 0.99, "attempt": 1}, {"class": "red", "loaded": true, "path": [[2.2883807015899813, -2.0485062942401795], [-0.75, -1.65], [-1.3499999999999999, -0.8999999999999999], [-2.1, 1.05], [-1.9616217150670612, 2.15]], "length_m": 7.222799403455383, "radius_m": 1.12, "attempt": 1}, {"class": "green", "loaded": false, "path": [[-3.7538148690266184, 2.1487752459101204], [-3.4499999999999997, 1.2], [-0.75, -1.5], [0.15, -1.65], [1.05, -1.5], [1.5, -0.75], [1.6365983625809077, 0.10813327378033265]], "length_m": 8.38301721640598, "radius_m": 0.99, "attempt": 1}, {"class": "green", "loaded": true, "path": [[2.6584417491384817, 0.09489680524690809], [1.05, -1.65], [0.0, -1.7999999999999998], [-0.75, -1.65], [-1.9615864616028422, 0.0]], "length_m": 6.245700735190244, "radius_m": 1.12, "attempt": 1}, {"class": "blue", "loaded": false, "path": [[-3.7542145754849514, -0.0008231676847986511], [-3.4499999999999997, -0.8999999999999999], [-2.85, -1.3499999999999999], [0.44999999999999996, -1.65], [1.05, -1.5], [1.5, -0.75], [1.5, 0.8999999999999999], [0.9307435394112624, 1.9052615808792899]], "length_m": 9.311212144373181, "radius_m": 0.99, "attempt": 1}, {"class": "blue", "loaded": true, "path": [[2.188358104266402, 1.9451885075210005], [1.5, -1.2], [0.75, -1.7999999999999998], [-1.9616669690982724, -2.15]], "length_m": 6.914264591552356, "radius_m": 1.12, "attempt": 1}], "state_history": ["INICIO", "DETECTAR", "PLANIFICAR", "NAVEGAR", "ALINEAR", "ALINEAR", "LLEGADA", "INSERTAR", "ELEVAR", "PLANIFICAR", "TRANSPORTAR", "TRANSPORTAR", "DEPOSITAR", "RETIRAR", "VERIFICAR", "ENTREGADO", "DETECTAR", "PLANIFICAR", "NAVEGAR", "ALINEAR", "ALINEAR", "LLEGADA", "INSERTAR", "ELEVAR", "PLANIFICAR", "TRANSPORTAR", "TRANSPORTAR", "DEPOSITAR", "RETIRAR", "VERIFICAR", "ENTREGADO", "DETECTAR", "PLANIFICAR", "NAVEGAR", "ALINEAR", "ALINEAR", "LLEGADA", "INSERTAR", "ELEVAR", "PLANIFICAR", "TRANSPORTAR", "TRANSPORTAR", "DEPOSITAR", "RETIRAR", "VERIFICAR", "ENTREGADO", "FIN"], "objects": [{"class": "red", "detected_position_m": [2.6815258674552402, -1.984762962432935], "zone_m": [-2.35, 2.15], "success": true, "arrival_success": true, "initial_pose": [2.75, -2.05, -0.0, -0.0, -0.0, -0.0], "stage_offset_m": 1.65, "dock_entry": {"attempt": 1, "distance": 1.1275775796010887, "cross": -0.0074000798349009855, "yaw": -0.02425196382326373, "fork_envelope": 0.0058497622550251335}, "distance_final_m": 1.1276018620065384, "dock_final": {"attempt": 1, "distance": 0.4616192984100187, "cross": -0.0014937057598203296, "yaw": -0.0032390663015034564, "fork_envelope": 0.0008950828054721311}, "inserted_pose": [2.75, -2.05, -0.0, -0.0, -0.0, -0.0], "raised_pose": [2.75, -2.05, 0.160017, 0.0, 0.0, -0.0], "lift_height_m": 0.18216509055189056, "carried_pose": [-2.34228, 2.12643, 0.1785, 0.0, 0.0, -0.022509], "placed_pose": [-2.34228, 2.12643, -0.0, -0.0, -0.0, -0.022509], "final_pose": [-2.34228, 2.12643, -0.0, -0.0, -0.0, -0.022509], "transport_distance_m": 6.58588514501278, "destination_error_m": 0.02480208257384837, "path_length_m": 14.784437485592287, "time_sim_s": 217.318, "replans": 0}, {"class": "green", "detected_position_m": [3.0365983625809077, 0.10813327378033265], "zone_m": [-2.35, 0.0], "success": true, "arrival_success": true, "initial_pose": [3.12, 0.1, -0.0, -0.0, -0.0, -0.0], "stage_offset_m": 1.4, "dock_entry": {"attempt": 1, "distance": 1.1275984112787114, "cross": 0.022488508669688143, "yaw": 0.023634504601643652, "fork_envelope": 0.018148649787343978}, "distance_final_m": 1.1278226412607883, "dock_final": {"attempt": 1, "distance": 0.46155825086151836, "cross": 0.005103194753091914, "yaw": 0.011063455403482827, "fork_envelope": 0.003063535187515126}, "inserted_pose": [3.12, 0.1, -0.0, -0.0, -0.0, -0.0], "raised_pose": [3.12, 0.1, 0.170514, -0.0, 0.0, 0.0], "lift_height_m": 0.19201327820632452, "carried_pose": [-2.34171, -0.015907, 0.1785, -0.0, 0.0, -0.028452], "placed_pose": [-2.34172, -0.015907, -0.0, 0.0, -0.0, -0.028452], "final_pose": [-2.34172, -0.015907, -0.0, 0.0, -0.0, -0.028452], "transport_distance_m": 5.462949733527575, "destination_error_m": 0.017932959850509928, "path_length_m": 17.253368498217014, "time_sim_s": 269.484, "replans": 0}, {"class": "blue", "detected_position_m": [2.5807435394112623, 1.9052615808792899], "zone_m": [-2.35, -2.15], "success": true, "arrival_success": true, "initial_pose": [2.65, 1.95, -0.0, 0.0, -0.0, 0.0], "stage_offset_m": 1.65, "dock_entry": {"attempt": 1, "distance": 1.1275884873623236, "cross": 0.021278062581081336, "yaw": 0.024016088092090992, "fork_envelope": 0.016868676193496395}, "distance_final_m": 1.1277892324274326, "dock_final": {"attempt": 1, "distance": 0.4616418957335977, "cross": 0.0048114924789994795, "yaw": 0.01043189843406312, "fork_envelope": 0.0028878836242188606}, "inserted_pose": [2.65, 1.95, -0.0, 0.0, -0.0, 0.0], "raised_pose": [2.65, 1.95, 0.170514, -0.0, 0.0, 0.0], "lift_height_m": 0.19201328127416525, "carried_pose": [-2.34212, -2.14801, 0.1785, -0.0, 0.0, -0.008248], "placed_pose": [-2.34213, -2.14801, -0.0, 0.0, -0.0, -0.008248], "final_pose": [-2.34213, -2.14801, -0.0, 0.0, -0.0, -0.008248], "transport_distance_m": 6.458718750417918, "destination_error_m": 0.008117696717665643, "path_length_m": 19.064524719271432, "time_sim_s": 282.224, "replans": 0}], "termination_reason": "Tres dep\u00f3sitos f\u00edsicos verificados", "ground_truth_used_for_docking_and_verification": true, "contact_coverage": "obstacle and cargo including deck and runners; intended active support excluded; runner contact during insertion is unexpected", "time_sim_s": 775.196}
+[INFO] [warehouse-7]: process has finished cleanly [pid 11913]
+[INFO] [vision-6]: sending signal 'SIGINT' to process[vision-6]
+[INFO] [parameter_bridge-5]: sending signal 'SIGINT' to process[parameter_bridge-5]
+[INFO] [parameter_bridge-4]: sending signal 'SIGINT' to process[parameter_bridge-4]
+[INFO] [static_transform_publisher-3]: sending signal 'SIGINT' to process[static_transform_publisher-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+[parameter_bridge-4] [INFO] [1796020460.058250644] [rclcpp]: signal_handler(signum=2)
+[parameter_bridge-5] [INFO] [1796020460.059203304] [rclcpp]: signal_handler(signum=2)
+[robot_state_publisher-2] [INFO] [1796020460.061645983] [rclcpp]: signal_handler(signum=2)
+[static_transform_publisher-3] [INFO] [1796020460.063006530] [rclcpp]: signal_handler(signum=2)
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 11908]
+[INFO] [static_transform_publisher-3]: process has finished cleanly [pid 11909]
+[ERROR] [parameter_bridge-4]: process has died [pid 11910, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /forkbot/lift_cmd@std_msgs/msg/Float64]gz.msgs.Double /clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock /camera/image_raw@sensor_msgs/msg/Image[gz.msgs.Image /camera/camera_info@sensor_msgs/msg/CameraInfo[gz.msgs.CameraInfo /cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist /odom@nav_msgs/msg/Odometry[gz.msgs.Odometry /wheel_odom@nav_msgs/msg/Odometry[gz.msgs.Odometry /joint_states@sensor_msgs/msg/JointState[gz.msgs.Model /forkbot_tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V --ros-args -r /forkbot_tf:=/tf'].
+[ERROR] [parameter_bridge-5]: process has died [pid 11911, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge --ros-args -r __node:=forkbot_contact_bridge --params-file /tmp/launch_params_mjwim5xa'].
+[INFO] [vision-6]: process has finished cleanly [pid 11912]
+[ERROR] [gazebo-1]: process[gazebo-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [gazebo-1]: sending signal 'SIGTERM' to process[gazebo-1]
+[ERROR] [gazebo-1]: process has died [pid 11906, exit code -15, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -r /home/jacinto/Descargas/ForkBot_Consolidado_R5/workspace/install/forkbot_final/share/forkbot_final/worlds/warehouse.sdf --force-version 10'].

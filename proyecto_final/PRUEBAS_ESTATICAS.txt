@@ -1,0 +1,19 @@
+PASS: sintaxis Python y Bash
+PASS: A* alcanza 3 anillos de llegada sin invadir mapa inflado
+PASS: MLP carga y clasifica 3 recortes dibujados de prueba
+PASS: proyeccion de camara y reconstruccion de punto
+PASS: XML, coherencia del mapa, tarimas dinámicas, sensores y holguras nominales
+PASS: seis órdenes de entrega, A* evita obstáculo y demás tarimas, con y sin carga
+PASS: objetivo desplazado produce nueva ruta; mapa bloqueado se rechaza
+PASS: regresión R4; 45 combinaciones de sesgo de cámara y posición de salida, sin reducir radios
+PASS: métodos reales de misión completan los seis órdenes en modelo cinemático ideal con carga solidaria simulada; NO prueba física
+PASS: falla lógica transitoria -> RECUPERACION -> A* -> entrega ideal
+PASS: seis órdenes con sesgo de visión y desplazamiento lateral sintético de 8.5 cm al girar
+PASS: error lateral/angular inducido al entrar -> retirada -> segundo acople -> depósito ideal
+PASS: desplazamiento de tarima durante acople -> parada sin levantar ni reportar entrega
+PASS: la comprobación geométrica rechaza un error combinado de 2 cm y 0.12 rad
+PASS: seis órdenes con deslizamiento sintético, respuesta reducida y retardo de actuadores
+PASS: reintento de inserción sin volver a A* y sin navegación adicional
+PASS: error persistente -> tres intentos máximo, correcciones angulares acotadas, sin entrega falsa
+PASS: seis órdenes con centro de giro desplazado, deriva continua y actuadores con retardo (modelo cinemático)
+PASS: seis ordenes con ganancia angular doble y retardo de 0.35 s (modelo sintetico)

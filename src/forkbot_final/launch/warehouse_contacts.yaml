@@ -1,0 +1,115 @@
+- ros_topic_name: "/contacts/obstacle"
+  gz_topic_name: "/world/forkbot_cell/model/obstacle/link/body/sensor/contact/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+- ros_topic_name: "/contacts/red"
+  gz_topic_name: "/world/forkbot_cell/model/red/link/body/sensor/contact/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+- ros_topic_name: "/contacts/green"
+  gz_topic_name: "/world/forkbot_cell/model/green/link/body/sensor/contact/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+- ros_topic_name: "/contacts/blue"
+  gz_topic_name: "/world/forkbot_cell/model/blue/link/body/sensor/contact/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/blue/deck"
+  gz_topic_name: "/world/forkbot_cell/model/blue/link/body/sensor/contact_deck/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/blue/runner_0"
+  gz_topic_name: "/world/forkbot_cell/model/blue/link/body/sensor/contact_runner_0/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/blue/runner_1"
+  gz_topic_name: "/world/forkbot_cell/model/blue/link/body/sensor/contact_runner_1/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/blue/runner_2"
+  gz_topic_name: "/world/forkbot_cell/model/blue/link/body/sensor/contact_runner_2/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/red/deck"
+  gz_topic_name: "/world/forkbot_cell/model/red/link/body/sensor/contact_deck/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/red/runner_0"
+  gz_topic_name: "/world/forkbot_cell/model/red/link/body/sensor/contact_runner_0/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/red/runner_1"
+  gz_topic_name: "/world/forkbot_cell/model/red/link/body/sensor/contact_runner_1/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/red/runner_2"
+  gz_topic_name: "/world/forkbot_cell/model/red/link/body/sensor/contact_runner_2/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/green/deck"
+  gz_topic_name: "/world/forkbot_cell/model/green/link/body/sensor/contact_deck/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/green/runner_0"
+  gz_topic_name: "/world/forkbot_cell/model/green/link/body/sensor/contact_runner_0/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/green/runner_1"
+  gz_topic_name: "/world/forkbot_cell/model/green/link/body/sensor/contact_runner_1/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/green/runner_2"
+  gz_topic_name: "/world/forkbot_cell/model/green/link/body/sensor/contact_runner_2/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/contacts/obstacle_2"
+  gz_topic_name: "/world/forkbot_cell/model/obstacle_2/link/body/sensor/contact/contact"
+  ros_type_name: "ros_gz_interfaces/msg/Contacts"
+  gz_type_name: "gz.msgs.Contacts"
+  direction: GZ_TO_ROS
+  lazy: false

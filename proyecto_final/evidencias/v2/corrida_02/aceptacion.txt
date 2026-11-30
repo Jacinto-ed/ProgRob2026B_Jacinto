@@ -1,0 +1,2 @@
+VALIDACION NO APROBADA
+No existe metadata de rosbag

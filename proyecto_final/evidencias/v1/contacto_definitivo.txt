@@ -1,0 +1,183 @@
+header:
+  stamp:
+    sec: 62
+    nanosec: 72000000
+  frame_id: ''
+contacts:
+- collision1:
+    id: 11
+    name: obstacle::body::collision
+    type: 0
+  collision2:
+    id: 52
+    name: forkbot::carriage_link::carriage_link_fixed_joint_lump__fork_left_link_collision_1
+    type: 0
+  positions:
+  - x: 1.1500000000000035
+    y: 0.09250000022364516
+    z: 0.042499977458519966
+  - x: 1.1500000000000035
+    y: 0.13750000022364517
+    z: 0.04249997745803047
+  normals:
+  - x: -1.0
+    y: -0.0
+    z: -0.0
+  - x: -1.0
+    y: -0.0
+    z: -0.0
+  depths:
+  - 3.608224830031759e-15
+  - 3.497202527569243e-15
+  wrenches:
+  - header:
+      stamp:
+        sec: 0
+        nanosec: 0
+      frame_id: ''
+    body_1_name:
+      data: ''
+    body_1_id:
+      data: 0
+    body_2_name:
+      data: ''
+    body_2_id:
+      data: 0
+    body_1_wrench:
+      force:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      torque:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+    body_2_wrench:
+      force:
+        x: -0.0
+        y: -0.0
+        z: -0.0
+      torque:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+  - header:
+      stamp:
+        sec: 0
+        nanosec: 0
+      frame_id: ''
+    body_1_name:
+      data: ''
+    body_1_id:
+      data: 0
+    body_2_name:
+      data: ''
+    body_2_id:
+      data: 0
+    body_1_wrench:
+      force:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      torque:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+    body_2_wrench:
+      force:
+        x: -0.0
+        y: -0.0
+        z: -0.0
+      torque:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+- collision1:
+    id: 11
+    name: obstacle::body::collision
+    type: 0
+  collision2:
+    id: 53
+    name: forkbot::carriage_link::carriage_link_fixed_joint_lump__fork_right_link_collision_2
+    type: 0
+  positions:
+  - x: 1.1500000000000044
+    y: -0.13749999977635485
+    z: 0.0424999774610218
+  - x: 1.1500000000000041
+    y: -0.09249999977635484
+    z: 0.0424999774605323
+  normals:
+  - x: -1.0
+    y: -0.0
+    z: -0.0
+  - x: -1.0
+    y: -0.0
+    z: -0.0
+  depths:
+  - 4.385380947269368e-15
+  - 4.274358644806853e-15
+  wrenches:
+  - header:
+      stamp:
+        sec: 0
+        nanosec: 0
+      frame_id: ''
+    body_1_name:
+      data: ''
+    body_1_id:
+      data: 0
+    body_2_name:
+      data: ''
+    body_2_id:
+      data: 0
+    body_1_wrench:
+      force:
+        x: -2.095454363588322e-06
+        y: 2.5638991488945453e-11
+        z: 2.563899148894546e-11
+      torque:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+    body_2_wrench:
+      force:
+        x: 2.095454363588322e-06
+        y: -2.5638991488945453e-11
+        z: -2.563899148894546e-11
+      torque:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+  - header:
+      stamp:
+        sec: 0
+        nanosec: 0
+      frame_id: ''
+    body_1_name:
+      data: ''
+    body_1_id:
+      data: 0
+    body_2_name:
+      data: ''
+    body_2_id:
+      data: 0
+    body_1_wrench:
+      force:
+        x: -1.814617493482095e-06
+        y: 0.0
+        z: 0.0
+      torque:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+    body_2_wrench:
+      force:
+        x: 1.814617493482095e-06
+        y: -0.0
+        z: -0.0
+      torque:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+---

@@ -1,0 +1,31 @@
+
+Files:             0_rosbag_validado_20261129_191723_2026_11_29-19_17_26.mcap
+Bag size:          752.6 MiB
+Storage id:        mcap
+ROS Distro:        lyrical
+Duration:          228.865499242s
+Start:             Nov 29 2026 19:17:26.633181686 (1796001446.633181686)
+End:               Nov 29 2026 19:21:15.498680928 (1796001675.498680928)
+Messages:          113378
+Topic information: Topic: /camera/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 836 | Serialization Format: cdr
+                   Topic: /camera/image_raw | Type: sensor_msgs/msg/Image | Count: 835 | Serialization Format: cdr
+                   Topic: /clock | Type: rosgraph_msgs/msg/Clock | Count: 83500 | Serialization Format: cdr
+                   Topic: /cmd_vel | Type: geometry_msgs/msg/Twist | Count: 1661 | Serialization Format: cdr
+                   Topic: /contacts/blue | Type: ros_gz_interfaces/msg/Contacts | Count: 0 | Serialization Format: cdr
+                   Topic: /contacts/green | Type: ros_gz_interfaces/msg/Contacts | Count: 0 | Serialization Format: cdr
+                   Topic: /contacts/obstacle | Type: ros_gz_interfaces/msg/Contacts | Count: 0 | Serialization Format: cdr
+                   Topic: /contacts/red | Type: ros_gz_interfaces/msg/Contacts | Count: 0 | Serialization Format: cdr
+                   Topic: /forkbot/detections | Type: std_msgs/msg/String | Count: 215 | Serialization Format: cdr
+                   Topic: /forkbot/markers | Type: visualization_msgs/msg/MarkerArray | Count: 1670 | Serialization Format: cdr
+                   Topic: /forkbot/metrics | Type: std_msgs/msg/String | Count: 1122 | Serialization Format: cdr
+                   Topic: /forkbot/path | Type: nav_msgs/msg/Path | Count: 1670 | Serialization Format: cdr
+                   Topic: /forkbot/state | Type: std_msgs/msg/String | Count: 1670 | Serialization Format: cdr
+                   Topic: /joint_states | Type: sensor_msgs/msg/JointState | Count: 4831 | Serialization Format: cdr
+                   Topic: /odom | Type: nav_msgs/msg/Odometry | Count: 4832 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 7248 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 2 | Serialization Format: cdr
+                   Topic: /wheel_odom | Type: nav_msgs/msg/Odometry | Count: 3286 | Serialization Format: cdr
+Services:          0
+Service information: 
+Actions:           0
+Action information: 

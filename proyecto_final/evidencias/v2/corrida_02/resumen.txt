@@ -1,0 +1,22 @@
+FORKBOT — RESULTADOS DE EJECUCIÓN
+mode: autonomous_astar_physical
+expected_objects: 3
+detected_objects: 3
+arrivals: 3
+arrival_rate: 1.0
+successes: 3
+delivery_rate: 1.0
+total_path_m: 51.10272363294145
+collision_episodes: 0
+replans: 0
+termination_reason: Tres depósitos físicos verificados
+{"class": "red", "detected_position_m": [2.6815258674552402, -1.984762962432935], "zone_m": [-2.35, 2.15], "success": true, "arrival_success": true, "initial_pose": [2.75, -2.05, -0.0, -0.0, -0.0, -0.0], "stage_offset_m": 1.65, "dock_entry": {"attempt": 1, "distance": 1.1275775796010887, "cross": -0.0074000798349009855, "yaw": -0.02425196382326373, "fork_envelope": 0.0058497622550251335}, "distance_final_m": 1.1276018620065384, "dock_final": {"attempt": 1, "distance": 0.4616192984100187, "cross": -0.0014937057598203296, "yaw": -0.0032390663015034564, "fork_envelope": 0.0008950828054721311}, "inserted_pose": [2.75, -2.05, -0.0, -0.0, -0.0, -0.0], "raised_pose": [2.75, -2.05, 0.160017, 0.0, 0.0, -0.0], "lift_height_m": 0.18216509055189056, "carried_pose": [-2.34228, 2.12643, 0.1785, 0.0, 0.0, -0.022509], "placed_pose": [-2.34228, 2.12643, -0.0, -0.0, -0.0, -0.022509], "final_pose": [-2.34228, 2.12643, -0.0, -0.0, -0.0, -0.022509], "transport_distance_m": 6.58588514501278, "destination_error_m": 0.02480208257384837, "path_length_m": 14.784437485592287, "time_sim_s": 217.318, "replans": 0}
+{"class": "green", "detected_position_m": [3.0365983625809077, 0.10813327378033265], "zone_m": [-2.35, 0.0], "success": true, "arrival_success": true, "initial_pose": [3.12, 0.1, -0.0, -0.0, -0.0, -0.0], "stage_offset_m": 1.4, "dock_entry": {"attempt": 1, "distance": 1.1275984112787114, "cross": 0.022488508669688143, "yaw": 0.023634504601643652, "fork_envelope": 0.018148649787343978}, "distance_final_m": 1.1278226412607883, "dock_final": {"attempt": 1, "distance": 0.46155825086151836, "cross": 0.005103194753091914, "yaw": 0.011063455403482827, "fork_envelope": 0.003063535187515126}, "inserted_pose": [3.12, 0.1, -0.0, -0.0, -0.0, -0.0], "raised_pose": [3.12, 0.1, 0.170514, -0.0, 0.0, 0.0], "lift_height_m": 0.19201327820632452, "carried_pose": [-2.34171, -0.015907, 0.1785, -0.0, 0.0, -0.028452], "placed_pose": [-2.34172, -0.015907, -0.0, 0.0, -0.0, -0.028452], "final_pose": [-2.34172, -0.015907, -0.0, 0.0, -0.0, -0.028452], "transport_distance_m": 5.462949733527575, "destination_error_m": 0.017932959850509928, "path_length_m": 17.253368498217014, "time_sim_s": 269.484, "replans": 0}
+{"class": "blue", "detected_position_m": [2.5807435394112623, 1.9052615808792899], "zone_m": [-2.35, -2.15], "success": true, "arrival_success": true, "initial_pose": [2.65, 1.95, -0.0, 0.0, -0.0, 0.0], "stage_offset_m": 1.65, "dock_entry": {"attempt": 1, "distance": 1.1275884873623236, "cross": 0.021278062581081336, "yaw": 0.024016088092090992, "fork_envelope": 0.016868676193496395}, "distance_final_m": 1.1277892324274326, "dock_final": {"attempt": 1, "distance": 0.4616418957335977, "cross": 0.0048114924789994795, "yaw": 0.01043189843406312, "fork_envelope": 0.0028878836242188606}, "inserted_pose": [2.65, 1.95, -0.0, 0.0, -0.0, 0.0], "raised_pose": [2.65, 1.95, 0.170514, -0.0, 0.0, 0.0], "lift_height_m": 0.19201328127416525, "carried_pose": [-2.34212, -2.14801, 0.1785, -0.0, 0.0, -0.008248], "placed_pose": [-2.34213, -2.14801, -0.0, 0.0, -0.0, -0.008248], "final_pose": [-2.34213, -2.14801, -0.0, 0.0, -0.0, -0.008248], "transport_distance_m": 6.458718750417918, "destination_error_m": 0.008117696717665643, "path_length_m": 19.064524719271432, "time_sim_s": 282.224, "replans": 0}
+classic: 1320 cuadros; 6 cuadros evaluados; procesamiento medio (ms): 5.463
+  correctos=18; erróneos=0; omitidos=0; extras=0; tasa correcta=1.0000
+  Error medio de posición (m): 0.0846
+ai: 1320 cuadros; 6 cuadros evaluados; procesamiento medio (ms): 3.629
+  correctos=18; erróneos=0; omitidos=0; extras=0; tasa correcta=1.0000
+  Error medio de posición (m): 0.0869
+Las métricas del modo V2 se evalúan frente a las poses reales sólo al inicio; las detecciones siguen durante la misión.
