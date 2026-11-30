@@ -56,6 +56,7 @@ class Grid:
 def rectangles(obstacles,objects,exclude=None):
     return list(obstacles)+[(p[0],p[1],PALLET_SIZE,PALLET_SIZE) for c,p in objects.items() if c!=exclude]
 
+# Seleccionar una aproximacion accesible a la tarima.
 def choose_pick(start,center,rects,other_rects,headings=(0.,math.pi)):
     """A* a una pose de preaproximación; último segmento recto hasta la tarima.
     Las dos entradas longitudinales son compatibles con los túneles de la tarima.
@@ -74,6 +75,7 @@ def choose_pick(start,center,rects,other_rects,headings=(0.,math.pi)):
         if choices: return min(choices,key=lambda c:c[0])
     return None
 
+# Calcular la aproximacion y retirada del deposito.
 def choose_drop(start,zone,rects,offset=DOCK_OFFSET,heading_hint=0.):
     """Planifica hasta la entrada de descarga. Último tramo recto en reversa.
     Se evalúan cuatro orientaciones y se reserva espacio para retirar las horquillas.

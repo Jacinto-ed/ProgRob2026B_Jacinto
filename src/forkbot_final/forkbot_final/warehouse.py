@@ -282,6 +282,7 @@ class Warehouse(Node):
             w=clamp(1.1*err-.40*self.motion[1],-.12 if dock else -.22,.12 if dock else .22)
             self.command(sign*v,w)
 
+    # Corregir la alineacion de las horquillas con la tarima.
     def dock_track(self, center, heading, offset, inserting=False):
         """Axis tracking: bounded yaw, no bearing-to-goal rotation near pallet."""
         self.route=[self.pose[:2],shift(center,heading,-offset)]
@@ -382,6 +383,7 @@ class Warehouse(Node):
                     raise RuntimeError('Tarima se movió durante retirada; parada segura')
                 self.replans+=1
 
+    # Controlar la altura de la articulacion prismatica.
     def set_lift(self,height):
         self.stop(); start=time.monotonic(); stable=None
         while True:
@@ -461,6 +463,7 @@ class Warehouse(Node):
             v=0. if abs(err)>.30 else min(.13 if self.carrying else .30,max(.025,.65*d))*math.cos(err)
             self.command(-v if reverse else v,w)
 
+    # Detener el robot y atender fallas de navegacion.
     def recover(self,reason):
         self.change('RECUPERACION',str(reason)); self.stop(); self.recoveries+=1
         self.spin(1.0)
@@ -470,6 +473,7 @@ class Warehouse(Node):
         self.unexpected_contact=None
         self.check()
 
+    # Planificar y seguir la ruta considerando la carga.
     def navigate(self,goal,rects,loaded=False):
         radius=LOADED_RADIUS if loaded else EMPTY_RADIUS
         for attempt in range(3):
@@ -499,6 +503,7 @@ class Warehouse(Node):
                 if attempt==2: raise
         raise RuntimeError('Replanificación agotada')
 
+    # Recoger, elevar, transportar y depositar la mercancia.
     def deliver(self,c):
         self.active=c; start_length=self.path_length; start=self.get_clock().now().nanoseconds; replans_before=self.replans
         item=next(a for a in self.items if a['class']==c); observed=self.positions[c]
@@ -576,6 +581,7 @@ class Warehouse(Node):
         self.graph_snapshot()
         return data
 
+    # Coordinar la secuencia autonoma de transporte.
     def run(self):
         start=time.monotonic()
         while time.monotonic()-start<100:

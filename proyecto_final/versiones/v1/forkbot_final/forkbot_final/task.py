@@ -80,6 +80,7 @@ class Task(Node):
     @staticmethod
     def xy(obj): return (obj['x'],obj['y'])
 
+    # Guardar los resultados experimentales de la mision.
     def finish(self):
         if not self.finished:
             data={'expected_objects':3,'detected_objects':len(self.items),'successes':sum(x['success'] for x in self.results),'arrival_rate':sum(x['success'] for x in self.results)/3,'total_path_m':self.total_length,'collision_episodes':self.collisions,'replans':self.replans,'state_history':self.history,'objects':self.results,'termination_reason':self.reason}
@@ -87,6 +88,7 @@ class Task(Node):
             self.summary=json.dumps(data); self.finished=True; self.get_logger().info('METRICAS: '+self.summary)
         m=String(); m.data=self.summary; self.metric_pub.publish(m); self.command()
 
+    # Gestionar los estados y transiciones de la navegacion.
     def tick(self):
         self.publish(); now=time.monotonic(); elapsed=now-self.state_since
         if self.state=='FIN': self.finish(); return

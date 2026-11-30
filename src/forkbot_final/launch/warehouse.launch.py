@@ -13,6 +13,7 @@ from launch_ros.actions import Node
 from ament_index_python.packages import get_package_share_directory
 
 
+# Integrar la simulacion y el transporte autonomo.
 def generate_launch_description():
     share=Path(get_package_share_directory('forkbot_final'))
     description=xacro.process_file(str(share/'urdf/forkbot_warehouse.urdf.xacro')).toxml()

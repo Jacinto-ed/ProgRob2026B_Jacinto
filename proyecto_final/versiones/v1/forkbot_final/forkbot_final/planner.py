@@ -18,6 +18,7 @@ def rect_distance(p,r):
     return math.hypot(max(abs(p[0]-x)-w/2,0),max(abs(p[1]-y)-h/2,0))
 
 
+# Buscar una ruta libre mediante el algoritmo A*.
 def plan(start,goal,objects):
     rects=[OBSTACLE]+[(x,y,.45,.45) for x,y in objects]
     def free(p):

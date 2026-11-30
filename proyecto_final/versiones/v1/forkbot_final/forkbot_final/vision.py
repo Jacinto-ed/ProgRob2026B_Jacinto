@@ -23,6 +23,7 @@ TOP=.45
 CANDIDATES={'candidate':[((0,95,35),(15,255,255)),((35,95,35),(90,255,255)),((95,95,35),(145,255,255)),((165,95,35),(179,255,255))]}
 
 
+# Comparar las detecciones con las posiciones de referencia.
 def evaluate(detections):
     unused=set(TRUTH); correct=wrong=extra=0; errors=[]
     for item in detections:
@@ -55,6 +56,7 @@ class Vision(Node):
     def on_info(self,msg):
         self.info=msg
 
+    # Procesar la imagen y estimar la posicion de los objetos.
     def on_image(self,msg):
         now=time.monotonic()
         if self.info is None or now-self.last<.30: return
